@@ -4,6 +4,8 @@ A fast, zero-dependency **Zsh plugin** for inline **Makefile autocomplete** and 
 
 Works out of the box with **Oh My Zsh**, **Zinit**, **Sheldon**, **Antigen**, or plain `~/.zshrc` — and plays nicely alongside `zsh-autosuggestions`, `zsh-syntax-highlighting`, Powerlevel10k, and Starship.
 
+![zsh-makefile-autocomplete demo](assets/demo.gif)
+
 ## Features
 
 - **Instant Makefile target discovery:** Automatically detects `GNUmakefile`, `Makefile`, and `makefile` in the current working directory and parses targets while skipping `.PHONY`, variables, and pattern rules.
@@ -46,14 +48,14 @@ Press `Tab` to switch between `build`, `test`, and `clean` (or `Shift-Tab` to go
 ### Manual (`~/.zshrc`)
 
 ```zsh
-git clone https://github.com/<your-user>/zsh-makefile-autocomplete.git ~/.zsh/zsh-makefile-autocomplete
+git clone https://github.com/gderiyenko/zsh-makefile-autocomplete.git ~/.zsh/zsh-makefile-autocomplete
 echo 'source ~/.zsh/zsh-makefile-autocomplete/zsh-makefile-autocomplete.plugin.zsh' >> ~/.zshrc
 ```
 
 ### Oh My Zsh
 
 ```zsh
-git clone https://github.com/<your-user>/zsh-makefile-autocomplete.git \
+git clone https://github.com/gderiyenko/zsh-makefile-autocomplete.git \
   ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-makefile-autocomplete
 ```
 
@@ -66,20 +68,20 @@ plugins=(... zsh-makefile-autocomplete)
 ### Zinit
 
 ```zsh
-zinit light <your-user>/zsh-makefile-autocomplete
+zinit light gderiyenko/zsh-makefile-autocomplete
 ```
 
 ### Sheldon
 
 ```toml
 [plugins.zsh-makefile-autocomplete]
-github = "<your-user>/zsh-makefile-autocomplete"
+github = "gderiyenko/zsh-makefile-autocomplete"
 ```
 
 ### Antigen
 
 ```zsh
-antigen bundle <your-user>/zsh-makefile-autocomplete
+antigen bundle gderiyenko/zsh-makefile-autocomplete
 ```
 
 ## Configuration
